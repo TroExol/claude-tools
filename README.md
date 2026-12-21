@@ -34,6 +34,7 @@ Most entries link out to their upstream authors; `web-search-router` is built he
 | [`serper`](https://github.com/marcopesani/mcp-server-serper?tab=readme-ov-file#installing-via-smithery) | Google Search API — web search and page scraping |
 | [`tavily`](https://docs.tavily.com/documentation/mcp#connect-to-claude-code) | Research-oriented search: crawl, extract, map, research |
 | [`figma`](https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#claude-code) | Figma integration for working with design files |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Plugins
 
